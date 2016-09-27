@@ -1,7 +1,7 @@
 
 ## Basic Board Layout 
+![Board Layout]( virtual-planning-board/wiki-images/board-layout.png )
 
-[[Image(source:screenshots/board-layout.png)]]
 
 ## Organising Tickets 
 
