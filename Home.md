@@ -1,7 +1,7 @@
 
 ## Basic Board Layout 
 
-See virtual-planning-board/wiki-images/board-layout.png 
+[[images/board-layout.png]]
 
 ## Organising Tickets 
 
@@ -24,7 +24,7 @@ See virtual-planning-board/wiki-images/board-layout.png
 
 * Trac tickets are picked up automatically from any trac repository that the board is configured to use.  They appear in the "unassigned section" when they are created (or for existing repositories, when they are edited)  This can be accessed from the "show" link at the bottom of the board
 
-See  virtual-planning-board/wiki-images/board-showing-unassigned-tickets.png
+[[images/board-showing-unassigned-tickets.png]]
 
 
 * Tickets can then be dragged around as normal (they must then be saved as normal)
@@ -34,4 +34,4 @@ See  virtual-planning-board/wiki-images/board-showing-unassigned-tickets.png
 * Projects are colour coded (default colour is set but can be changed by clicking on the project in the legend)
 * A scrollbar for the legend can be seen by clicking the arrow marked in the "board layout" 
 
-See virtual-planning-board/wiki-images/board-show-project-legend.png
+[[images/virtual-planning-board/wiki-images/board-show-project-legend.png]]
