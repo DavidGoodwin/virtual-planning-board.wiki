@@ -34,4 +34,4 @@
 * Projects are colour coded (default colour is set but can be changed by clicking on the project in the legend)
 * A scrollbar for the legend can be seen by clicking the arrow marked in the "board layout" 
 
-[[images/virtual-planning-board/wiki-images/board-show-project-legend.png]]
+[[images/board-show-project-legend.png]]
